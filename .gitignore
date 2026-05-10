@@ -8,3 +8,11 @@ wheels/
 
 # Virtual environments
 .venv
+
+# misc
+data/
+wandb/
+embeddings_files/
+checkpoints/
+.env
+*.pt
